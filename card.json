@@ -4,7 +4,7 @@
   "location": "Copenhagen",
   "avatar": "avatar.png",
   "line": "Marketer who codes. I build the systems behind growth: data, signals, routing, tracking and outreach that run on their own.",
-  "now": ["Sorting thousands of unsegmented CRM companies by ICP fit", "Auto-enrolling website visitors into the right sequence", "Turning my GTM automations into public n8n templates"],
+  "now": ["Sorting thousands of unsegmented CRM companies by ICP fit", "Auto-enrolling website visitors into the right sequence", "Building ABM lists for three new retail verticals"],
   "focus": ["GTM automation", "RevOps tooling", "Enrichment & routing", "Signals", "SEO & AEO", "Tracking", "Internal AI"],
   "stack": [
     { "label": "Automation", "items": ["n8n", "Make", "Zapier"] },
@@ -22,7 +22,7 @@
     { "b": "10 / 20", "t": "top US keywords cited in Google AI Overviews" },
     { "b": "12 in 12", "t": "automations in 12 days while job hunting" },
     { "b": "6+ yrs", "t": "in marketing across SaaS, e-commerce and B2B" },
-    { "b": "~12k", "t": "LinkedIn followers" }
+    { "b": "~13k", "t": "LinkedIn followers" }
   ],
   "builds": [
     { "name": "Sales meeting prep agent", "what": "Calendar + HubSpot deals → Claude brief in Slack before 07:00" },
@@ -36,5 +36,5 @@
     { "label": "LinkedIn", "url": "https://www.linkedin.com/in/daniel-%C8%99fi%C8%9Ba-ab7905119" }
   ],
   "accent": "#46c9cf",
-  "updated": "2026-11-30"
+  "updated": "2026-12-07"
 }

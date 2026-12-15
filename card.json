@@ -4,7 +4,7 @@
   "location": "Copenhagen",
   "avatar": "avatar.png",
   "line": "Marketer who codes. I build the systems behind growth: data, signals, routing, tracking and outreach that run on their own.",
-  "now": ["Sorting thousands of unsegmented CRM companies by ICP fit", "Auto-enrolling website visitors into the right sequence", "Building ABM lists for three new retail verticals"],
+  "now": ["Launching the Copenhagen GTM Map on Product Hunt", "Building a lighter iPhone version of Grand Tour Copenhagen", "Finding what our best customers have in common"],
   "focus": ["GTM automation", "RevOps tooling", "Enrichment & routing", "Signals", "SEO & AEO", "Tracking", "Internal AI"],
   "stack": [
     { "label": "Automation", "items": ["n8n", "Make", "Zapier"] },
@@ -36,5 +36,5 @@
     { "label": "LinkedIn", "url": "https://www.linkedin.com/in/daniel-%C8%99fi%C8%9Ba-ab7905119" }
   ],
   "accent": "#46c9cf",
-  "updated": "2026-12-07"
+  "updated": "2026-12-14"
 }

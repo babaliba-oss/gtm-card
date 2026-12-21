@@ -1,10 +1,10 @@
 {
   "name": "Daniel Șfița",
-  "role": "GTM Automation Specialist at Claimlane",
+  "role": "GTM Engineer",
   "location": "Copenhagen",
   "avatar": "avatar.png",
-  "line": "Marketer who codes. I build the systems behind growth: data, signals, routing, tracking and outreach that run on their own.",
-  "now": ["Sorting thousands of unsegmented CRM companies by ICP fit", "Auto-enrolling website visitors into the right sequence", "Building ABM lists for three new retail verticals"],
+  "line": "I build the tools that find accounts ready to buy, add the data sales is missing, score them and send them to the right rep.",
+  "now": ["Nordic GTM map: the tools 11,000+ startups use", "Getting Grand Tour Copenhagen ready for Product Hunt", "Sharing a free n8n template every week"],
   "focus": ["GTM automation", "RevOps tooling", "Enrichment & routing", "Signals", "SEO & AEO", "Tracking", "Internal AI"],
   "stack": [
     { "label": "Automation", "items": ["n8n", "Make", "Zapier"] },
@@ -22,7 +22,7 @@
     { "b": "10 / 20", "t": "top US keywords cited in Google AI Overviews" },
     { "b": "12 in 12", "t": "automations in 12 days while job hunting" },
     { "b": "6+ yrs", "t": "in marketing across SaaS, e-commerce and B2B" },
-    { "b": "~13k", "t": "LinkedIn followers" }
+    { "b": "13.6k", "t": "LinkedIn followers" }
   ],
   "builds": [
     { "name": "Sales meeting prep agent", "what": "Calendar + HubSpot deals → Claude brief in Slack before 07:00" },
@@ -33,8 +33,8 @@
   "links": [
     { "label": "Site", "url": "https://danielsfita.com" },
     { "label": "GitHub", "url": "https://github.com/babaliba-oss" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/daniel-%C8%99fi%C8%9Ba-ab7905119" }
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/danielsfita" }
   ],
   "accent": "#46c9cf",
-  "updated": "2026-12-07"
+  "updated": "2026-12-21"
 }
